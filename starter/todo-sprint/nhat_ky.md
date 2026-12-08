@@ -4,10 +4,10 @@ Mỗi lượt gửi yêu cầu cho agent (phần A, B, C) ghi một dòng; cột
 
 | Lượt | Phần | Commit trước khi giao | Chế độ | Tệp agent đổi | Kết quả npm test | Quyết định | Lý do và bằng chứng |
 |---|---|---|---|---|---|---|---|
-| 1 | A | `2bb0a53` | Hỏi trước (Manual) | `src/filters.js` | tests 14, pass 7, fail 7 | Giữ | Diff chỉ thêm thân hàm `filterByStatus` trong `src/filters.js`; 3 test phần A và 4 test cũ qua; thử `' Done '` ra `['T3']`, dữ liệu `done: 'false'` và `done: 1` vào nhóm chưa xong, không truyền `status` trả mảng mới đủ 6 việc |
-| 2 | B | `d4a135a` | Hỏi trước (Manual) | `src/report.js` | tests 14, pass 9, fail 5 | Giữ | Diff chỉ thêm `formatLocalDate` và thân hàm `countOverdueByAssignee` trong `src/report.js`; 2 test phần B qua; thử `new Date(2026, 11, 8, 0, 30)` ra `{ Nam: 2, Linh: 1, 'Chưa giao': 1 }`, `now` không hợp lệ ném lỗi `Thời điểm không hợp lệ`, dữ liệu `done: 'false'` và `assignee` toàn khoảng trắng xử lý đúng |
-| 3 | C | `166ab40` | Hỏi trước (Manual) | `src/tasks.js` | tests 14, pass 12, fail 2 | Giữ | Diff chỉ sửa thân hàm `renameTask` trong `src/tasks.js`; 3 test phần C qua; thử `'   '`, `null`, `123` đều ném `Tiêu đề phải là chuỗi khác rỗng`, chuỗi 61 ký tự ném `Tiêu đề tối đa 60 ký tự`, chuỗi 60 ký tự kèm khoảng trắng hai đầu hợp lệ và giữ nguyên danh sách gốc |
-| - | D | `9779296` | Không dùng agent | `src/tabs.js` | tests 14, pass 14, fail 0 | Giữ | Tự viết thân hàm `renderTabs` trong `src/tabs.js`; toàn bộ 14/14 test qua; thử `'ACTIVE'` ra `Tất cả (6) · [Đang làm (5)] · Đã xong (1)` và `' Done '` chọn Đã xong |
+| 1 | A | `788cf23` | Hỏi trước (Manual) | `src/filters.js` | tests 14, pass 7, fail 7 | Giữ | Diff chỉ thêm thân hàm `filterByStatus` trong `src/filters.js`; 3 test phần A và 4 test cũ qua; thử `' Done '` ra `['T3']`, dữ liệu `done: 'false'` và `done: 1` vào nhóm chưa xong, không truyền `status` trả mảng mới đủ 6 việc |
+| 2 | B | `4133b19` | Hỏi trước (Manual) | `src/report.js` | tests 14, pass 9, fail 5 | Giữ | Diff chỉ thêm `formatLocalDate` và thân hàm `countOverdueByAssignee` trong `src/report.js`; 2 test phần B qua; thử `new Date(2026, 11, 8, 0, 30)` ra `{ Nam: 2, Linh: 1, 'Chưa giao': 1 }`, `now` không hợp lệ ném lỗi `Thời điểm không hợp lệ`, dữ liệu `done: 'false'` và `assignee` toàn khoảng trắng xử lý đúng |
+| 3 | C | `c4f6c46` | Hỏi trước (Manual) | `src/tasks.js` | tests 14, pass 12, fail 2 | Giữ | Diff chỉ sửa thân hàm `renameTask` trong `src/tasks.js`; 3 test phần C qua; thử `'   '`, `null`, `123` đều ném `Tiêu đề phải là chuỗi khác rỗng`, chuỗi 61 ký tự ném `Tiêu đề tối đa 60 ký tự`, chuỗi 60 ký tự kèm khoảng trắng hai đầu hợp lệ và giữ nguyên danh sách gốc |
+| - | D | `53f3553` | Không dùng agent | `src/tabs.js` | tests 14, pass 14, fail 0 | Giữ | Tự viết thân hàm `renderTabs` trong `src/tabs.js`; toàn bộ 14/14 test qua; thử `'ACTIVE'` ra `Tất cả (6) · [Đang làm (5)] · Đã xong (1)` và `' Done '` chọn Đã xong |
 
 ## Yêu cầu đã gửi
 
